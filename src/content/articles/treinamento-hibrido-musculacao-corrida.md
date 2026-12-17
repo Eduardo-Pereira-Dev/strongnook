@@ -10,6 +10,66 @@ author: "Equipe StrongNook"
 tags: ["treinamento híbrido", "musculação", "corrida", "treino para iniciantes", "força e resistência"]
 featured: false
 draft: false
+video:
+  id: "y26QSEqc83c"
+  title: "Treinamento híbrido: musculação e corrida — StrongNook"
+  orientation: "vertical"
+  caption: "Assista ao vídeo e continue a leitura para aprender como organizar sua rotina."
+productsTitle: "Equipamentos para apoiar seu treinamento híbrido"
+productsDescription: "Confira algumas opções para complementar sua rotina. Avalie suas necessidades antes de comprar."
+products:
+  - eyebrow: "CORRIDA"
+    name: "Tênis para corrida"
+    description: "Considere conforto, ajuste aos pés, tipo de atividade e características do percurso na hora de escolher seu tênis."
+    image: "/images/products/tenis-corrida.webp"
+    imageAlt: "Tênis esportivo preto para corrida com entressola clara"
+    url: "https://link.amazon/B0dDLy7JO"
+    buttonLabel: "Ver na Amazon"
+  - eyebrow: "VESTUÁRIO"
+    name: "Roupas esportivas"
+    description: "Leggings, shorts e camisetas confortáveis ajudam a acompanhar os movimentos durante a academia e a corrida."
+    image: "/images/products/roupa-esportiva.webp"
+    imageAlt: "Pessoa usando legging preta esportiva"
+    url: "https://link.amazon/B0dZecHEh"
+    buttonLabel: "Ver na Amazon"
+  - eyebrow: "TREINO DE FORÇA"
+    name: "Kit de halteres 15 kg"
+    description: "Uma opção para ampliar os exercícios de força em casa. Avalie a carga, o espaço disponível e suas necessidades."
+    image: "/images/products/kit-halteres.webp"
+    imageAlt: "Kit de halteres ajustáveis de 15 kg com acessórios"
+    url: "https://link.amazon/B0a1LNvTi"
+    buttonLabel: "Ver na Amazon"
+  - eyebrow: "ACESSÓRIOS"
+    name: "Copo para hidratação"
+    description: "Um acessório prático para levar sua bebida e manter a hidratação como parte da rotina de exercícios."
+    image: "/images/products/copo-termico.webp"
+    imageAlt: "Copo térmico preto com tampa e canudo"
+    url: "https://link.amazon/B0iSkLBXM"
+    buttonLabel: "Ver na Amazon"
+offer:
+  eyebrow: "MATERIAL DIGITAL"
+  title: "Organize seus treinos e acompanhe sua evolução"
+  description: "Conheça o material digital sobre treinamento híbrido e tenha um ponto de partida para organizar sua rotina de força e resistência."
+  image: "/images/products/metodo-hibrido.webp"
+  imageAlt: "Capa do produto digital Método Híbrido"
+  url: "https://go.hotmart.com/P109030778W"
+  buttonLabel: "Conhecer o método"
+faq:
+  - question: "Posso fazer musculação e correr no mesmo dia?"
+    answer: >-
+      Sim, é possível combinar as duas atividades no mesmo dia. Entretanto, é importante considerar a intensidade, a duração dos exercícios e o tempo de recuperação necessário.
+  - question: "Fazer corrida atrapalha o ganho de massa muscular?"
+    answer: >-
+      A combinação não impede necessariamente o desenvolvimento muscular. O resultado depende de fatores como organização dos treinos, alimentação, recuperação e volume total de exercícios.
+  - question: "Quantas vezes por semana devo fazer treinamento híbrido?"
+    answer: >-
+      Não existe uma frequência única adequada para todas as pessoas. A quantidade de sessões deve considerar o condicionamento físico, os objetivos e a capacidade de recuperação.
+  - question: "Posso fazer treinamento híbrido em casa?"
+    answer: >-
+      Sim. É possível combinar exercícios de força realizados em casa com corridas ao ar livre. Halteres, barras e outros equipamentos podem ampliar as possibilidades de treinamento.
+  - question: "Iniciantes podem praticar treinamento híbrido?"
+    answer: >-
+      Sim. A modalidade pode ser adaptada para diferentes níveis de experiência. O importante é começar gradualmente e evitar aumentos excessivos de intensidade e volume.
 ---
 
 Você não precisa escolher entre ganhar músculos e melhorar seu desempenho na corrida. Com o treinamento híbrido, é possível combinar musculação e corrida em uma mesma rotina, desenvolvendo diferentes capacidades físicas e construindo um corpo mais preparado para os desafios do dia a dia.
@@ -22,21 +82,6 @@ Neste guia, você vai descobrir como funciona o treinamento híbrido, quais são
 
 **Se você deseja começar, continue lendo e descubra como estruturar sua rotina de treinamento.**
 
-
-<div class="youtube-short-section">
-  <p class="youtube-short-heading">Assista ao vídeo: treinamento híbrido na prática</p>
-  <div class="youtube-short-frame">
-    <iframe
-      src="https://www.youtube.com/embed/y26QSEqc83c"
-      title="Treinamento híbrido: musculação e corrida — StrongNook"
-      loading="lazy"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
-  </div>
-  <p class="youtube-short-caption">Veja o conteúdo em vídeo e continue a leitura para aprender como organizar sua rotina.</p>
-</div>
 
 ## O que é treinamento híbrido?
 
@@ -126,59 +171,9 @@ Uma planilha de treinamento pode ajudar a distribuir as atividades, acompanhar s
 
 ## Quais equipamentos você precisa para começar?
 
-Uma das vantagens da combinação entre musculação e corrida é a possibilidade de treinar utilizando equipamentos diferentes, de acordo com sua estrutura e seus objetivos.
+Uma rotina híbrida pode combinar itens simples para corrida, treino de força e hidratação. Você não precisa comprar tudo de uma vez: escolha os equipamentos de acordo com seu nível, espaço disponível e objetivos.
 
-Você não precisa comprar tudo de uma vez. Conheça algumas opções que podem apoiar sua rotina e escolha o que realmente faz sentido para você.
-
-<div class="equipment-grid">
-  <article class="equipment-card">
-    <a class="equipment-card__media" href="https://link.amazon/B0dDLy7JO" target="_blank" rel="sponsored nofollow noopener" aria-label="Ver tênis para corrida na Amazon">
-      <img src="/images/products/tenis-corrida.webp" alt="Tênis esportivo preto para corrida com entressola clara" loading="lazy" />
-    </a>
-    <div class="equipment-card__content">
-      <span class="equipment-card__eyebrow">CORRIDA</span>
-      <h3>Tênis para corrida</h3>
-      <p>Considere conforto, ajuste aos pés, tipo de atividade e características do percurso na hora de escolher seu tênis.</p>
-      <a class="equipment-card__button" href="https://link.amazon/B0dDLy7JO" target="_blank" rel="sponsored nofollow noopener">Ver na Amazon <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="equipment-card">
-    <a class="equipment-card__media" href="https://link.amazon/B0dZecHEh" target="_blank" rel="sponsored nofollow noopener" aria-label="Ver roupas esportivas na Amazon">
-      <img src="/images/products/roupa-esportiva.webp" alt="Pessoa usando legging preta esportiva" loading="lazy" />
-    </a>
-    <div class="equipment-card__content">
-      <span class="equipment-card__eyebrow">VESTUÁRIO</span>
-      <h3>Roupas esportivas</h3>
-      <p>Leggings, shorts e camisetas confortáveis ajudam a acompanhar os movimentos durante a academia e a corrida.</p>
-      <a class="equipment-card__button" href="https://link.amazon/B0dZecHEh" target="_blank" rel="sponsored nofollow noopener">Ver na Amazon <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="equipment-card">
-    <a class="equipment-card__media" href="https://link.amazon/B0a1LNvTi" target="_blank" rel="sponsored nofollow noopener" aria-label="Ver kit de halteres na Amazon">
-      <img src="/images/products/kit-halteres.webp" alt="Kit de halteres ajustáveis de 15 kg com acessórios" loading="lazy" />
-    </a>
-    <div class="equipment-card__content">
-      <span class="equipment-card__eyebrow">TREINO DE FORÇA</span>
-      <h3>Kit de halteres 15 kg</h3>
-      <p>Uma opção para ampliar os exercícios de força em casa. Avalie a carga, o espaço disponível e suas necessidades.</p>
-      <a class="equipment-card__button" href="https://link.amazon/B0a1LNvTi" target="_blank" rel="sponsored nofollow noopener">Ver na Amazon <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-
-  <article class="equipment-card">
-    <a class="equipment-card__media" href="https://link.amazon/B0iSkLBXM" target="_blank" rel="sponsored nofollow noopener" aria-label="Ver copo térmico na Amazon">
-      <img src="/images/products/copo-termico.webp" alt="Copo térmico preto com tampa e canudo" loading="lazy" />
-    </a>
-    <div class="equipment-card__content">
-      <span class="equipment-card__eyebrow">ACESSÓRIOS</span>
-      <h3>Copo para hidratação</h3>
-      <p>Um acessório prático para levar sua bebida e manter a hidratação como parte da rotina de exercícios.</p>
-      <a class="equipment-card__button" href="https://link.amazon/B0iSkLBXM" target="_blank" rel="sponsored nofollow noopener">Ver na Amazon <span aria-hidden="true">↗</span></a>
-    </div>
-  </article>
-</div>
+A seleção de produtos recomendados aparece ao final deste artigo.
 
 ## Como a alimentação influencia o treinamento híbrido?
 
@@ -232,40 +227,6 @@ Em vez de escolher exercícios aleatoriamente todos os dias, você pode utilizar
 - Evolução das atividades.
 - Períodos de recuperação.
 
-<div class="hybrid-offer-card">
-  <div class="hybrid-offer-card__image">
-    <img src="/images/products/metodo-hibrido.webp" alt="Capa do produto digital Método Híbrido" loading="lazy" />
-  </div>
-  <div class="hybrid-offer-card__content">
-    <span class="equipment-card__eyebrow">MATERIAL DIGITAL</span>
-    <h3>Organize seus treinos e acompanhe sua evolução</h3>
-    <p>Conheça o material digital sobre treinamento híbrido e tenha um ponto de partida para organizar sua rotina de força e resistência.</p>
-    <a class="equipment-card__button" href="https://go.hotmart.com/P109030778W" target="_blank" rel="sponsored nofollow noopener">Conhecer o método <span aria-hidden="true">↗</span></a>
-  </div>
-</div>
-
-## Perguntas frequentes sobre treinamento híbrido
-
-### Posso fazer musculação e correr no mesmo dia?
-
-Sim, é possível combinar as duas atividades no mesmo dia. Entretanto, é importante considerar a intensidade, a duração dos exercícios e o tempo de recuperação necessário.
-
-### Fazer corrida atrapalha o ganho de massa muscular?
-
-A combinação não impede necessariamente o desenvolvimento muscular. O resultado depende de fatores como organização dos treinos, alimentação, recuperação e volume total de exercícios.
-
-### Quantas vezes por semana devo fazer treinamento híbrido?
-
-Não existe uma frequência única adequada para todas as pessoas. A quantidade de sessões deve considerar o condicionamento físico, os objetivos e a capacidade de recuperação.
-
-### Posso fazer treinamento híbrido em casa?
-
-Sim. É possível combinar exercícios de força realizados em casa com corridas ao ar livre. Halteres, barras e outros equipamentos podem ampliar as possibilidades de treinamento.
-
-### Iniciantes podem praticar treinamento híbrido?
-
-Sim. A modalidade pode ser adaptada para diferentes níveis de experiência. O importante é começar gradualmente e evitar aumentos excessivos de intensidade e volume.
-
 ## Conclusão: transforme sua rotina com o treinamento híbrido
 
 Combinar musculação e corrida é uma excelente alternativa para quem deseja desenvolver força, resistência e um condicionamento físico mais abrangente.
@@ -280,6 +241,3 @@ Explore nossas recomendações de produtos fitness e conheça materiais digitais
 
 **Seu próximo passo começa com um bom planejamento!**
 
----
-
-*Aviso de afiliados: este artigo pode conter links de afiliados. Caso você realize uma compra por meio desses links, poderemos receber uma comissão, sem custo adicional para você.*

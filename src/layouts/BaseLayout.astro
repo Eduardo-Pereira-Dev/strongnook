@@ -57,7 +57,12 @@ const socialImage = new URL(image, SITE.url).toString();
             '.prose-page > *',
             '.article-header',
             '.article-hero-image',
-            '.article-body > *'
+            '.article-body > *',
+            '.article-video-module',
+            '.article-product-card',
+            '.article-offer-module',
+            '.article-faq-item',
+            '.article-related-section .article-card'
           ];
 
           const elements = [...document.querySelectorAll(selectors.join(','))];

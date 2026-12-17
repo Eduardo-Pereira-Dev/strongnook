@@ -1,0 +1,16 @@
+---
+import ArticleCard from '../ArticleCard.astro';
+const { articles = [], title = 'Continue explorando' } = Astro.props;
+---
+{articles.length > 0 && (
+  <section class="article-related-section">
+    <div class="container">
+      <div class="section-heading">
+        <div><span class="eyebrow">MAIS CONTEÚDOS</span><h2>{title}</h2></div>
+      </div>
+      <div class="article-grid">
+        {articles.map((article) => <ArticleCard article={article} />)}
+      </div>
+    </div>
+  </section>
+)}

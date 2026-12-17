@@ -1,0 +1,21 @@
+---
+const { video } = Astro.props;
+const orientationClass = video.orientation === 'vertical' ? 'article-video-frame--vertical' : 'article-video-frame--horizontal';
+---
+<section class="article-video-module" aria-label="Vídeo relacionado">
+  <div class="article-module-heading">
+    <span class="eyebrow accent-text">ASSISTA TAMBÉM</span>
+    <h2>{video.title}</h2>
+  </div>
+  <div class={`article-video-frame ${orientationClass}`}>
+    <iframe
+      src={`https://www.youtube-nocookie.com/embed/${video.id}?rel=0`}
+      title={video.title}
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+  {video.caption && <p class="article-video-caption">{video.caption}</p>}
+</section>

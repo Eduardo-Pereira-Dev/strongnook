@@ -1,0 +1,16 @@
+---
+const { product } = Astro.props;
+---
+<article class="article-product-card">
+  <a class="article-product-image" href={product.url} target="_blank" rel="sponsored nofollow noopener" aria-label={`Ver ${product.name}`}>
+    <img src={product.image} alt={product.imageAlt} loading="lazy" />
+  </a>
+  <div class="article-product-content">
+    {product.eyebrow && <span class="article-product-eyebrow">{product.eyebrow}</span>}
+    <h3>{product.name}</h3>
+    <p>{product.description}</p>
+    <a class="article-product-button" href={product.url} target="_blank" rel="sponsored nofollow noopener">
+      {product.buttonLabel} <span aria-hidden="true">↗</span>
+    </a>
+  </div>
+</article>

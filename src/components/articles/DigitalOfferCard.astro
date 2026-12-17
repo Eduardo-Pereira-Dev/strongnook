@@ -1,0 +1,18 @@
+---
+const { offer } = Astro.props;
+---
+{offer && (
+  <section class="article-offer-module">
+    <div class="article-offer-image">
+      <img src={offer.image} alt={offer.imageAlt} loading="lazy" />
+    </div>
+    <div class="article-offer-content">
+      {offer.eyebrow && <span class="article-product-eyebrow">{offer.eyebrow}</span>}
+      <h2>{offer.title}</h2>
+      <p>{offer.description}</p>
+      <a class="article-product-button" href={offer.url} target="_blank" rel="sponsored nofollow noopener">
+        {offer.buttonLabel} <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </section>
+)}

@@ -19,7 +19,37 @@ const articles = defineCollection({
     author: z.string().default('Equipe StrongNook'),
     tags: z.array(z.string()).default([]),
     featured: z.boolean().default(false),
-    draft: z.boolean().default(false)
+    draft: z.boolean().default(false),
+    video: z.object({
+      id: z.string().regex(/^[A-Za-z0-9_-]+$/),
+      title: z.string(),
+      orientation: z.enum(['vertical', 'horizontal']).default('horizontal'),
+      caption: z.string().optional()
+    }).optional(),
+    productsTitle: z.string().optional(),
+    productsDescription: z.string().optional(),
+    products: z.array(z.object({
+      eyebrow: z.string().optional(),
+      name: z.string(),
+      description: z.string(),
+      image: z.string(),
+      imageAlt: z.string(),
+      url: z.string().url(),
+      buttonLabel: z.string().default('Ver produto')
+    })).default([]),
+    offer: z.object({
+      eyebrow: z.string().optional(),
+      title: z.string(),
+      description: z.string(),
+      image: z.string(),
+      imageAlt: z.string(),
+      url: z.string().url(),
+      buttonLabel: z.string().default('Saiba mais')
+    }).optional(),
+    faq: z.array(z.object({
+      question: z.string(),
+      answer: z.string()
+    })).default([])
   })
 });
 

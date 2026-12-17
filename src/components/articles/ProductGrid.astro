@@ -1,0 +1,17 @@
+---
+import ProductCard from './ProductCard.astro';
+const { products = [], title = 'Produtos recomendados', description } = Astro.props;
+---
+{products.length > 0 && (
+  <section class="article-products-module">
+    <div class="article-module-heading">
+      <span class="eyebrow accent-text">SELEÇÃO STRONGNOOK</span>
+      <h2>{title}</h2>
+      {description && <p>{description}</p>}
+    </div>
+    <div class="article-product-grid">
+      {products.map((product) => <ProductCard product={product} />)}
+    </div>
+    <p class="article-affiliate-note">Os links podem ser de afiliados. Podemos receber uma comissão por compras qualificadas, sem custo adicional para você.</p>
+  </section>
+)}

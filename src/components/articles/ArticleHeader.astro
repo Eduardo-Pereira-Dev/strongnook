@@ -1,0 +1,17 @@
+---
+const { category, title, description, author, pubDate, updatedDate } = Astro.props;
+const published = pubDate.toISOString();
+---
+<div class="article-topline">
+  <a href="/">Início</a><span aria-hidden="true">/</span><a href={`/categorias/${category.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '-')}/`}>{category}</a>
+</div>
+<header class="article-header">
+  <span class="eyebrow accent-text">{category}</span>
+  <h1>{title}</h1>
+  <p class="article-deck">{description}</p>
+  <div class="article-byline">
+    <span>Por {author}</span><span aria-hidden="true">•</span>
+    <time datetime={published}>{pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</time>
+    {updatedDate && <span>• Atualizado em {updatedDate.toLocaleDateString('pt-BR')}</span>}
+  </div>
+</header>

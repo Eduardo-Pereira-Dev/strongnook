@@ -1,42 +1,70 @@
 ---
 import BaseLayout from './BaseLayout.astro';
+import { getCollection } from 'astro:content';
 import { SITE } from '../data/site';
+import ArticleHeader from '../components/articles/ArticleHeader.astro';
+import YouTubeEmbed from '../components/articles/YouTubeEmbed.astro';
+import ProductGrid from '../components/articles/ProductGrid.astro';
+import DigitalOfferCard from '../components/articles/DigitalOfferCard.astro';
+import ArticleFAQ from '../components/articles/ArticleFAQ.astro';
+import RelatedArticles from '../components/articles/RelatedArticles.astro';
+
 const { article } = Astro.props;
-const { title, seoTitle, description, category, image, imageAlt, pubDate, updatedDate, author, tags } = article.data;
+const {
+  title, seoTitle, description, category, image, imageAlt,
+  pubDate, updatedDate, author, tags = [], video,
+  products = [], productsTitle, productsDescription, offer, faq = []
+} = article.data;
+
 const published = pubDate.toISOString();
 const modified = (updatedDate ?? pubDate).toISOString();
+const articles = await getCollection('articles', ({ data }) => !data.draft);
+const relatedArticles = articles
+  .filter((item) => item.slug !== article.slug)
+  .map((item) => ({
+    article: item,
+    sameCategory: item.data.category === category,
+    sharedTags: item.data.tags.filter((tag) => tags.includes(tag)).length
+  }))
+  .sort((a, b) => Number(b.sameCategory) - Number(a.sameCategory) || b.sharedTags - a.sharedTags)
+  .slice(0, 3)
+  .map((item) => item.article);
+const imageUrl = image.startsWith('http') ? image : new URL(image, SITE.url).toString();
 ---
 <BaseLayout title={`${seoTitle ?? title} | ${SITE.name}`} description={description} image={image} type="article">
   <article class="container article-page">
-    <div class="article-topline"><a href="/">Início</a><span>/</span><span>{category}</span></div>
-    <header class="article-header">
-      <span class="eyebrow accent-text">{category}</span>
-      <h1>{title}</h1>
-      <p class="article-deck">{description}</p>
-      <div class="article-byline">
-        <span>Por {author}</span><span>•</span>
-        <time datetime={published}>{pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</time>
-        {updatedDate && <span>• Atualizado em {updatedDate.toLocaleDateString('pt-BR')}</span>}
-      </div>
-    </header>
-    <img class="article-hero-image" src={image} alt={imageAlt} />
+    <ArticleHeader
+      category={category}
+      title={title}
+      description={description}
+      author={author}
+      pubDate={pubDate}
+      updatedDate={updatedDate}
+    />
+    {image && <img class="article-hero-image" src={image} alt={imageAlt} />}
+    {video && <YouTubeEmbed video={video} />}
     <div class="article-body">
       <slot />
-      <aside class="health-note">
-        <strong>Importante:</strong> este conteúdo é educativo e não substitui orientação individual de profissionais de saúde ou educação física. Adapte qualquer atividade à sua condição e procure orientação qualificada quando necessário.
-      </aside>
-      {tags?.length > 0 && <div class="tag-list">{tags.map(tag => <span>#{tag}</span>)}</div>}
     </div>
+    <ProductGrid products={products} title={productsTitle} description={productsDescription} />
+    <DigitalOfferCard offer={offer} />
+    <ArticleFAQ items={faq} />
+    <aside class="health-note">
+      <strong>Importante:</strong> este conteúdo é educativo e não substitui orientação individual de profissionais de saúde ou educação física. Adapte qualquer atividade à sua condição e procure orientação qualificada quando necessário.
+    </aside>
+    {tags.length > 0 && <div class="tag-list">{tags.map((tag) => <span>#{tag}</span>)}</div>}
   </article>
+  <RelatedArticles articles={relatedArticles} />
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: title,
     description,
-    image: new URL(image, SITE.url).toString(),
+    image: imageUrl,
     datePublished: published,
     dateModified: modified,
     author: { '@type': 'Organization', name: author },
-    publisher: { '@type': 'Organization', name: SITE.name }
+    publisher: { '@type': 'Organization', name: SITE.name },
+    mainEntityOfPage: new URL(`/artigos/${article.slug}/`, SITE.url).toString()
   })} />
 </BaseLayout>
