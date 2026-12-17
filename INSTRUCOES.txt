@@ -1,24 +1,15 @@
-STRONGNOOK — CARDS COM FOTOS REAIS DOS PRODUTOS
+STRONGNOOK — VÍDEO DO YOUTUBE SHORT
 
-O artigo "Treinamento Híbrido" agora apresenta os equipamentos em cards visuais com as quatro fotos reais enviadas:
-- Tênis para corrida
-- Roupa esportiva
-- Kit de halteres 15 kg
-- Copo para hidratação
-
-A quinta imagem (capa Método Híbrido) foi colocada em um card separado de material digital na seção sobre plano de treinamento.
+O vídeo https://youtube.com/shorts/y26QSEqc83c foi inserido após a introdução do artigo, antes de 'O que é treinamento híbrido?', em player vertical 9:16.
 
 Arquivos incluídos:
 - src/content/articles/treinamento-hibrido-musculacao-corrida.md
 - src/styles/global.css
-- public/images/products/ (5 imagens enviadas)
 
-Como aplicar:
+Instalação:
 1. Extraia o ZIP.
-2. Copie as pastas `src` e `public` para C:\Users\User\Desktop\strongnook.
-3. Mescle as pastas. Substitua o arquivo Markdown e o CSS quando solicitado; adicione as cinco imagens dentro de public/images/products.
-4. No CMD do projeto, execute `npm run dev`.
-5. Abra o artigo:
-   http://localhost:4321/artigos/treinamento-hibrido-musculacao-corrida/
+2. Copie a pasta src para C:\\Users\\User\\Desktop\\strongnook, mesclando pastas e substituindo os dois arquivos.
+3. Execute npm run dev e confira a página do artigo.
+4. Se estiver correto, publique com git add ., git commit e git push.
 
-Os links de afiliados Amazon e Hotmart foram preservados como estavam no artigo enviado. Confirme que são os endereços finais antes de publicar.
+O vídeo precisa permitir incorporação no YouTube e estar público ou não listado.

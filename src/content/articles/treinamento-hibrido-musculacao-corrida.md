@@ -22,6 +22,22 @@ Neste guia, você vai descobrir como funciona o treinamento híbrido, quais são
 
 **Se você deseja começar, continue lendo e descubra como estruturar sua rotina de treinamento.**
 
+
+<div class="youtube-short-section">
+  <p class="youtube-short-heading">Assista ao vídeo: treinamento híbrido na prática</p>
+  <div class="youtube-short-frame">
+    <iframe
+      src="https://www.youtube.com/embed/y26QSEqc83c"
+      title="Treinamento híbrido: musculação e corrida — StrongNook"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <p class="youtube-short-caption">Veja o conteúdo em vídeo e continue a leitura para aprender como organizar sua rotina.</p>
+</div>
+
 ## O que é treinamento híbrido?
 
 O treinamento híbrido é uma abordagem que combina diferentes modalidades de exercício, principalmente musculação e atividades cardiovasculares.
