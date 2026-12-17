@@ -1,0 +1,16 @@
+---
+const { article } = Astro.props;
+const { title, description, category, image, imageAlt, pubDate } = article.data;
+---
+<article class="article-card">
+  <a class="card-image" href={`/artigos/${article.slug}/`}>
+    <img src={image} alt={imageAlt} loading="lazy" />
+    <span class="category-pill">{category}</span>
+  </a>
+  <div class="card-content">
+    <p class="eyebrow">{pubDate.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric' })}</p>
+    <h3><a href={`/artigos/${article.slug}/`}>{title}</a></h3>
+    <p>{description}</p>
+    <a class="read-link" href={`/artigos/${article.slug}/`}>Ler artigo <span aria-hidden="true">→</span></a>
+  </div>
+</article>

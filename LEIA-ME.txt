@@ -1,0 +1,21 @@
+ATUALIZAÇÃO DA FAIXA ANIMADA — STRONGNOOK
+
+Este pacote contém os dois arquivos que precisam ser atualizados:
+- src/components/Header.astro
+- src/styles/global.css
+
+Como aplicar:
+1. Extraia o ZIP.
+2. Copie a pasta `src` para C:\Users\User\Desktop\strongnook.
+3. Escolha mesclar pastas e substituir os arquivos existentes.
+4. Confira se os arquivos ficaram exatamente em:
+   strongnook\src\components\Header.astro
+   strongnook\src\styles\global.css
+
+Para testar:
+1. No CMD, dentro da pasta strongnook, pressione Ctrl+C para encerrar o servidor antigo.
+2. Execute `npm run dev`.
+3. No navegador, faça Ctrl+Shift+R para recarregar sem cache.
+
+A faixa move as mensagens da esquerda para a direita. Ao passar o mouse, pausa.
+A animação é desativada se o sistema estiver configurado para reduzir animações.

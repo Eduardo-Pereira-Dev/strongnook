@@ -1,0 +1,42 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import { SITE } from '../data/site';
+const { article } = Astro.props;
+const { title, seoTitle, description, category, image, imageAlt, pubDate, updatedDate, author, tags } = article.data;
+const published = pubDate.toISOString();
+const modified = (updatedDate ?? pubDate).toISOString();
+---
+<BaseLayout title={`${seoTitle ?? title} | ${SITE.name}`} description={description} image={image} type="article">
+  <article class="container article-page">
+    <div class="article-topline"><a href="/">Início</a><span>/</span><span>{category}</span></div>
+    <header class="article-header">
+      <span class="eyebrow accent-text">{category}</span>
+      <h1>{title}</h1>
+      <p class="article-deck">{description}</p>
+      <div class="article-byline">
+        <span>Por {author}</span><span>•</span>
+        <time datetime={published}>{pubDate.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' })}</time>
+        {updatedDate && <span>• Atualizado em {updatedDate.toLocaleDateString('pt-BR')}</span>}
+      </div>
+    </header>
+    <img class="article-hero-image" src={image} alt={imageAlt} />
+    <div class="article-body">
+      <slot />
+      <aside class="health-note">
+        <strong>Importante:</strong> este conteúdo é educativo e não substitui orientação individual de profissionais de saúde ou educação física. Adapte qualquer atividade à sua condição e procure orientação qualificada quando necessário.
+      </aside>
+      {tags?.length > 0 && <div class="tag-list">{tags.map(tag => <span>#{tag}</span>)}</div>}
+    </div>
+  </article>
+  <script type="application/ld+json" set:html={JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    image: new URL(image, SITE.url).toString(),
+    datePublished: published,
+    dateModified: modified,
+    author: { '@type': 'Organization', name: author },
+    publisher: { '@type': 'Organization', name: SITE.name }
+  })} />
+</BaseLayout>

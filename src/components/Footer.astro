@@ -1,0 +1,21 @@
+---
+import { SITE } from '../data/site';
+---
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand footer-brand" href="/"><span class="brand-mark">S</span><span>STRONG<span class="brand-accent">NOOK</span></span></a>
+      <p>{SITE.tagline}</p>
+    </div>
+    <div class="footer-links">
+      <a href="/sobre/">Sobre o StrongNook</a>
+      <a href="/contato/">Contato</a>
+      <a href="/privacidade/">Política de privacidade</a>
+      <a href="/aviso-de-afiliados/">Aviso de afiliados</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© {new Date().getFullYear()} {SITE.name}. Todos os direitos reservados.</span>
+    <span>Informação clara para uma jornada mais forte.</span>
+  </div>
+</footer>

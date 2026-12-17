@@ -1,0 +1,24 @@
+STRONGNOOK — CARDS COM FOTOS REAIS DOS PRODUTOS
+
+O artigo "Treinamento Híbrido" agora apresenta os equipamentos em cards visuais com as quatro fotos reais enviadas:
+- Tênis para corrida
+- Roupa esportiva
+- Kit de halteres 15 kg
+- Copo para hidratação
+
+A quinta imagem (capa Método Híbrido) foi colocada em um card separado de material digital na seção sobre plano de treinamento.
+
+Arquivos incluídos:
+- src/content/articles/treinamento-hibrido-musculacao-corrida.md
+- src/styles/global.css
+- public/images/products/ (5 imagens enviadas)
+
+Como aplicar:
+1. Extraia o ZIP.
+2. Copie as pastas `src` e `public` para C:\Users\User\Desktop\strongnook.
+3. Mescle as pastas. Substitua o arquivo Markdown e o CSS quando solicitado; adicione as cinco imagens dentro de public/images/products.
+4. No CMD do projeto, execute `npm run dev`.
+5. Abra o artigo:
+   http://localhost:4321/artigos/treinamento-hibrido-musculacao-corrida/
+
+Os links de afiliados Amazon e Hotmart foram preservados como estavam no artigo enviado. Confirme que são os endereços finais antes de publicar.

@@ -1,0 +1,54 @@
+---
+import { SITE, CATEGORIES } from '../data/site';
+const currentPath = Astro.url.pathname;
+---
+<div class="announcement-bar" role="region" aria-label="Mensagem StrongNook">
+  <div class="announcement-track">
+    <div class="announcement-group">
+      <span>MOVIMENTO PARA TODOS OS NÍVEIS</span><span class="announcement-separator" aria-hidden="true">✦</span>
+      <span>CONHECIMENTO PARA COMEÇAR BEM</span><span class="announcement-separator" aria-hidden="true">✦</span>
+      <span>EVOLUA NO SEU RITMO</span><span class="announcement-separator" aria-hidden="true">✦</span>
+      <span>STRONGNOOK</span><span class="announcement-separator" aria-hidden="true">✦</span>
+    </div>
+    <div class="announcement-group" aria-hidden="true">
+      <span>MOVIMENTO PARA TODOS OS NÍVEIS</span><span class="announcement-separator">✦</span>
+      <span>CONHECIMENTO PARA COMEÇAR BEM</span><span class="announcement-separator">✦</span>
+      <span>EVOLUA NO SEU RITMO</span><span class="announcement-separator">✦</span>
+      <span>STRONGNOOK</span><span class="announcement-separator">✦</span>
+    </div>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-main">
+    <a class="brand" href="/" aria-label={`${SITE.name}, página inicial`}>
+      <span class="brand-symbol">S</span><span class="brand-name">strong<span>nook</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a class:list={[{ active: currentPath === '/' }]} href="/">Início</a>
+      <a href="/categorias/treinamento/">Treinamento</a>
+      <a href="/categorias/suplementacao/">Suplementação</a>
+      <a href="/categorias/equipamentos/">Equipamentos</a>
+      <a href="/categorias/moda/">Moda</a>
+      <a href="/sobre/">Sobre</a>
+    </nav>
+    <a class="header-search" href="#ultimos-artigos" aria-label="Explorar artigos"><span>⌕</span></a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  </div>
+  <div class="category-nav">
+    <div class="container category-nav-inner">
+      <span class="category-nav-label">EXPLORE</span>
+      {CATEGORIES.map((category) => (
+        <a href={`/categorias/${category.slug}/`}>{category.name}</a>
+      ))}
+    </div>
+  </div>
+</header>
+<script>
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.main-nav');
+  toggle?.addEventListener('click', () => {
+    const expanded = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!expanded));
+    nav?.classList.toggle('is-open');
+  });
+</script>

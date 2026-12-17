@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import { getCollection } from 'astro:content';
+import { CATEGORIES, SITE } from '../../data/site';
+export function getStaticPaths() {
+  return CATEGORIES.map(category => ({ params: { categoria: category.slug }, props: { category } }));
+}
+const { category } = Astro.props;
+const allArticles = await getCollection('articles', ({ data }) => !data.draft);
+const articles = allArticles.filter(article => article.data.category === category.name).sort((a,b) => b.data.pubDate.valueOf()-a.data.pubDate.valueOf());
+---
+<BaseLayout title={`${category.name} | ${SITE.name}`} description={category.description}>
+  <section class="page-hero"><div class="container"><span class="eyebrow accent-text">CATEGORIA</span><h1>{category.name}<span>.</span></h1><p>{category.description}</p></div></section>
+  <section class="container listing-section">
+    {articles.length ? <div class="article-grid">{articles.map(article => <ArticleCard article={article} />)}</div> : <p class="empty-state">Ainda não há artigos nesta categoria. Em breve teremos novidades!</p>}
+  </section>
+</BaseLayout>
