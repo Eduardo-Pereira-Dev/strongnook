@@ -1,27 +1,9 @@
-STRONGNOOK — ATUALIZAÇÃO DOS PRODUTOS AFILIADOS
+ATUALIZAÇÃO — VÍDEO DO YOUTUBE NO ARTIGO CONJUNTO DE ACADEMIA
 
-Este pacote atualiza o artigo:
-src/content/articles/conjunto-de-academia.md
-
-Inclui:
-- Os quatro links de afiliado fornecidos pelo usuário.
-- As quatro imagens originais dos produtos em public/images/products/.
-- A imagem de capa já escolhida em public/images/article-conjunto-de-academia.webp.
-- Metadados para o componente ProductGrid do padrão editorial StrongNook.
-
-INSTALAÇÃO
-1. Faça uma cópia de segurança do projeto.
-2. Extraia o ZIP na raiz de C:\Users\User\Desktop\strongnook.
-3. Mescle as pastas e substitua o arquivo do artigo quando solicitado.
-4. Execute no CMD:
-   cd /d C:\Users\User\Desktop\strongnook
-   npm run dev
-5. Confira:
+1. Extraia este ZIP.
+2. Copie a pasta src para C:\Users\User\Desktop\strongnook, mesclando as pastas.
+3. Substitua o arquivo src/content/articles/conjunto-de-academia.md.
+4. Execute npm run dev e confira o artigo em:
    http://localhost:4321/artigos/conjunto-de-academia/
-6. Verifique se aparecem os quatro cards com imagem e botão "Ver na Amazon".
-7. Antes de publicar, execute npm run build.
 
-OBSERVAÇÕES
-- Os links foram inseridos exatamente como enviados; teste cada redirecionamento na Amazon.
-- Nenhum preço, avaliação ou especificação adicional foi inventado.
-- O grid de produtos depende do ProductGrid/ArticleLayout já instalado no padrão editorial do StrongNook.
+O vídeo foi configurado como YouTube Shorts vertical. Os quatro cards, links de afiliados e imagens do artigo foram preservados.

@@ -41,6 +41,10 @@ products:
     imageAlt: "Conjunto fitness feminino lilás composto por top esportivo e legging."
     url: "https://link.amazon/B0b4CmsQy"
     buttonLabel: "Ver na Amazon"
+video:
+  id: "mzdFyAUMomE"
+  title: "Conjunto de Academia: conforto e estilo para treinar"
+  orientation: "vertical"
 featured: false
 draft: false
 ---
