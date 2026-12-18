@@ -1,15 +1,21 @@
-STRONGNOOK — VÍDEO DO YOUTUBE SHORT
+CORREÇÃO DIRETA — CARDS DO ARTIGO DE CREATINA
 
-O vídeo https://youtube.com/shorts/y26QSEqc83c foi inserido após a introdução do artigo, antes de 'O que é treinamento híbrido?', em player vertical 9:16.
+Este pacote é uma correção simplificada: os cards foram colocados diretamente no Markdown do artigo. Assim, a exibição não depende dos campos `products` do schema nem do componente ProductGrid.
 
-Arquivos incluídos:
-- src/content/articles/treinamento-hibrido-musculacao-corrida.md
-- src/styles/global.css
+1. Feche o servidor local do Astro com Ctrl+C.
+2. Faça uma cópia de segurança do arquivo atual `src/content/articles/creatina-gummies-vs-creatina-em-po.md`.
+3. Extraia este ZIP dentro da pasta do projeto `C:\Users\User\Desktop\strongnook`, preservando as pastas `src` e `public`.
+4. Quando o Windows perguntar, escolha substituir o arquivo Markdown existente.
+5. Confirme que estes quatro arquivos estão em `public\images\products\`:
+   - creatina-guday-gummies.webp
+   - creatina-myfit-gummies.webp
+   - creatina-max-titanium-creapure-250g.webp
+   - creatina-growth-creapure-250g.webp
+6. Abra o CMD e execute:
+   cd /d C:\Users\User\Desktop\strongnook
+   npm run dev
+7. Abra `http://localhost:4321/artigos/creatina-gummies-vs-creatina-em-po/` e procure as seções “Creatina gummies: opções para comparar” e “Creatina em pó: opções para comparar”.
 
-Instalação:
-1. Extraia o ZIP.
-2. Copie a pasta src para C:\\Users\\User\\Desktop\\strongnook, mesclando pastas e substituindo os dois arquivos.
-3. Execute npm run dev e confira a página do artigo.
-4. Se estiver correto, publique com git add ., git commit e git push.
+Se a página continuar mostrando `[INSERIR LINK DE AFILIADO...]`, o servidor está lendo outra cópia/pasta do projeto ou o arquivo Markdown não foi substituído. Confira o caminho da pasta antes de rodar `npm run dev`.
 
-O vídeo precisa permitir incorporação no YouTube e estar público ou não listado.
+Os quatro links de afiliado foram mantidos exatamente como enviados. Teste os redirecionamentos antes da publicação.

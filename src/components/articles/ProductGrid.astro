@@ -3,7 +3,7 @@ import ProductCard from './ProductCard.astro';
 const { products = [], title = 'Produtos recomendados', description } = Astro.props;
 ---
 {products.length > 0 && (
-  <section class="article-products-module">
+  <section id="produtos-recomendados" class="article-products-module">
     <div class="article-module-heading">
       <span class="eyebrow accent-text">SELEÇÃO STRONGNOOK</span>
       <h2>{title}</h2>

@@ -75,3 +75,16 @@ faq:
 Depois do frontmatter, escreva o artigo em Markdown normalmente.
 
 **Importante:** imagens locais devem ficar em `public/` e ser referenciadas a partir da raiz, por exemplo `/images/produto.webp`. Links de afiliados precisam ser válidos e identificados de forma transparente. Antes de publicar, revise informações relacionadas à saúde e exercício.
+
+
+## Artigo incluído neste pacote: Creatina Gummies vs. Creatina em Pó
+
+O arquivo `src/content/articles/creatina-gummies-vs-creatina-em-po.md` foi preparado na categoria **Suplementação**. As perguntas frequentes foram convertidas para o módulo FAQ compartilhado.
+
+Antes de publicar, complete estes itens do material original que não vieram como arquivos/links: 
+- Substitua a imagem de capa genérica por uma imagem própria, se disponível.
+- Insira imagens reais de creatina gummies e creatina monohidratada nos locais sinalizados no Markdown.
+- Substitua os cinco marcadores `INSERIR LINK DE AFILIADO` por URLs válidas da sua conta de afiliados. Nenhum link de produto foi fornecido no artigo recebido, por isso não foram inventados links nem reaproveitados links de outro artigo.
+- Confira a fonte original que embasa as afirmações sobre eficácia, equivalência de dosagem e velocidade de absorção antes da publicação. O arquivo recebido menciona especialistas e uma matéria de referência, mas não informa a referência bibliográfica ou o link da fonte.
+
+A data de publicação está definida como `2026-12-17`. Altere `pubDate` no frontmatter caso queira programar outra data.
