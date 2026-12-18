@@ -1,17 +1,27 @@
-ATUALIZAÇÃO — IMAGEM DE CAPA DO ARTIGO DE CREATINA
+STRONGNOOK — ATUALIZAÇÃO DOS PRODUTOS AFILIADOS
 
-Esta atualização substitui somente a imagem de capa (article-hero-image) do artigo
-"Creatina Gummies vs. Creatina em Pó". O vídeo do YouTube Shorts, os quatro cards,
-as imagens dos produtos e os links de afiliado foram preservados.
+Este pacote atualiza o artigo:
+src/content/articles/conjunto-de-academia.md
+
+Inclui:
+- Os quatro links de afiliado fornecidos pelo usuário.
+- As quatro imagens originais dos produtos em public/images/products/.
+- A imagem de capa já escolhida em public/images/article-conjunto-de-academia.webp.
+- Metadados para o componente ProductGrid do padrão editorial StrongNook.
 
 INSTALAÇÃO
-1. Extraia este ZIP.
-2. Copie a pasta public para C:\Users\User\Desktop\strongnook, mesclando as pastas.
-3. Copie a pasta src para C:\Users\User\Desktop\strongnook, substituindo o arquivo do artigo quando solicitado.
-4. Rode:
+1. Faça uma cópia de segurança do projeto.
+2. Extraia o ZIP na raiz de C:\Users\User\Desktop\strongnook.
+3. Mescle as pastas e substitua o arquivo do artigo quando solicitado.
+4. Execute no CMD:
    cd /d C:\Users\User\Desktop\strongnook
    npm run dev
-5. Confira /artigos/creatina-gummies-vs-creatina-em-po/.
+5. Confira:
+   http://localhost:4321/artigos/conjunto-de-academia/
+6. Verifique se aparecem os quatro cards com imagem e botão "Ver na Amazon".
+7. Antes de publicar, execute npm run build.
 
-A imagem nova fica em public/images/article-hero-image-creatina.webp e o frontmatter
-do artigo passa a apontar para esse arquivo.
+OBSERVAÇÕES
+- Os links foram inseridos exatamente como enviados; teste cada redirecionamento na Amazon.
+- Nenhum preço, avaliação ou especificação adicional foi inventado.
+- O grid de produtos depende do ProductGrid/ArticleLayout já instalado no padrão editorial do StrongNook.
