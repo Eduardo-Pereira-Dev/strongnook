@@ -1,21 +1,17 @@
-CORREÇÃO DIRETA — CARDS DO ARTIGO DE CREATINA
+ATUALIZAÇÃO — IMAGEM DE CAPA DO ARTIGO DE CREATINA
 
-Este pacote é uma correção simplificada: os cards foram colocados diretamente no Markdown do artigo. Assim, a exibição não depende dos campos `products` do schema nem do componente ProductGrid.
+Esta atualização substitui somente a imagem de capa (article-hero-image) do artigo
+"Creatina Gummies vs. Creatina em Pó". O vídeo do YouTube Shorts, os quatro cards,
+as imagens dos produtos e os links de afiliado foram preservados.
 
-1. Feche o servidor local do Astro com Ctrl+C.
-2. Faça uma cópia de segurança do arquivo atual `src/content/articles/creatina-gummies-vs-creatina-em-po.md`.
-3. Extraia este ZIP dentro da pasta do projeto `C:\Users\User\Desktop\strongnook`, preservando as pastas `src` e `public`.
-4. Quando o Windows perguntar, escolha substituir o arquivo Markdown existente.
-5. Confirme que estes quatro arquivos estão em `public\images\products\`:
-   - creatina-guday-gummies.webp
-   - creatina-myfit-gummies.webp
-   - creatina-max-titanium-creapure-250g.webp
-   - creatina-growth-creapure-250g.webp
-6. Abra o CMD e execute:
+INSTALAÇÃO
+1. Extraia este ZIP.
+2. Copie a pasta public para C:\Users\User\Desktop\strongnook, mesclando as pastas.
+3. Copie a pasta src para C:\Users\User\Desktop\strongnook, substituindo o arquivo do artigo quando solicitado.
+4. Rode:
    cd /d C:\Users\User\Desktop\strongnook
    npm run dev
-7. Abra `http://localhost:4321/artigos/creatina-gummies-vs-creatina-em-po/` e procure as seções “Creatina gummies: opções para comparar” e “Creatina em pó: opções para comparar”.
+5. Confira /artigos/creatina-gummies-vs-creatina-em-po/.
 
-Se a página continuar mostrando `[INSERIR LINK DE AFILIADO...]`, o servidor está lendo outra cópia/pasta do projeto ou o arquivo Markdown não foi substituído. Confira o caminho da pasta antes de rodar `npm run dev`.
-
-Os quatro links de afiliado foram mantidos exatamente como enviados. Teste os redirecionamentos antes da publicação.
+A imagem nova fica em public/images/article-hero-image-creatina.webp e o frontmatter
+do artigo passa a apontar para esse arquivo.

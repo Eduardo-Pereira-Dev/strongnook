@@ -4,12 +4,16 @@ seoTitle: "Creatina Gummies ou em Pó: Qual é Melhor? Compare!"
 description: "Creatina em goma ou em pó? Compare eficácia, praticidade, dosagem, ingredientes e preço para escolher a melhor opção para sua rotina de treino."
 pubDate: 2026-12-17
 category: "Suplementação"
-image: "/images/article-placeholder.svg"
-imageAlt: "Imagem ilustrativa sobre suplementação e creatina"
+image: "/images/article-hero-image-creatina.webp"
+imageAlt: "Creatina em gummies em um recipiente de vidro ao lado de creatina em pó, em ambiente de academia"
 author: "Equipe StrongNook"
 tags: ["creatina", "creatina gummies", "creatina monohidratada", "suplementação", "suplementos", "musculação"]
 featured: false
 draft: false
+video:
+  id: "nAnrpe4PKBs"
+  title: "Creatina em Pó vs. Gummies: veja as diferenças"
+  orientation: "vertical"
 faq:
   - question: "Creatina em goma funciona igual à creatina em pó?"
     answer: >-
